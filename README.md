@@ -76,13 +76,8 @@ The website was deployed on PythonAnywhere.
 ```
 
 ## Output
+<img width="1773" height="861" alt="image" src="https://github.com/user-attachments/assets/bd91bf8e-7664-4f9d-9a6e-c65f4065bbb9" />
 
-### Timetable Page
-![Timetable](output/timetable.png)
-
-## Links
-- **Live Website:** https://<username>.pythonanywhere.com
-- **GitHub Repository:** https://github.com/<your-username>/<repo-name>
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
